@@ -17,7 +17,7 @@ Case-based tutorials for a personal developer workstation, with the code beside 
 
 ## Quick start (Windows PowerShell)
 
-These Windows steps have not been verified yet. You need Git and uv.
+You need Git and uv. The same install and test steps run on a GitHub Windows runner; they have not been tried on a desktop Windows machine.
 
 ```powershell
 git clone https://github.com/vikramsankhala/developer-workstation-guide.git
@@ -27,15 +27,16 @@ uv pip install --python .venv --link-mode=copy -r requirements.txt
 .venv\Scripts\python.exe scripts\run_examples.py labs/03
 ```
 
-Some examples also need FFmpeg, Tesseract or the Cairo library installed on the system.
+Some examples also need FFmpeg, Tesseract or the Cairo library installed on the system. On Windows, the Tesseract installer folder (`C:\Program Files\Tesseract-OCR`) also supplies the Cairo library once it is on your `PATH`.
 
 ## Test status
 
 | Item | Status |
 |---|---|
-| Python worked labs (22) | Ran on Linux, Python 3.12 |
-| Python software tutorials (138) | Ran on Linux, Python 3.12 |
-| Capstone code cores (10) | Ran on Linux with synthetic data |
+| Python worked labs (22) | Ran on Linux and Windows, Python 3.12 |
+| Python software tutorials (138) | Ran on Linux and Windows, Python 3.12 |
+| Capstone code cores (10) | Ran on Linux and Windows with synthetic data |
+| Automated run on every push | 170 passed, 0 failed on GitHub's Ubuntu and Windows runners, 3 December 2026 |
 | PowerShell, desktop, server, web and hardware steps | Not run |
 | Capstone deployment and operation steps | Not rehearsed |
 
