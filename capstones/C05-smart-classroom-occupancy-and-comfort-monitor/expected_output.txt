@@ -1,0 +1,4 @@
+minute 15: FREE
+sensor silent for 5 min: OFFLINE
+rejected: sensor range
+rows stored 16

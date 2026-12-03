@@ -1,0 +1,43 @@
+name: examples
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  run:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    # Windows has not been verified yet, so it reports without blocking.
+    continue-on-error: ${{ matrix.os == 'windows-latest' }}
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: astral-sh/setup-uv@v5
+      - name: System tools (Linux)
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg tesseract-ocr graphviz libcairo2
+      - name: System tools (Windows)
+        if: runner.os == 'Windows'
+        run: choco install -y ffmpeg tesseract
+      - name: Install packages
+        run: |
+          uv venv .venv --python 3.12
+          uv pip install --python .venv --link-mode=copy -r requirements.txt
+          uv venv .venv-dowhy --python 3.12
+          uv pip install --python .venv-dowhy -r requirements-dowhy.txt
+      - name: Run examples (Linux)
+        if: runner.os == 'Linux'
+        run: DOWHY_PYTHON="$PWD/.venv-dowhy/bin/python" .venv/bin/python scripts/run_examples.py
+      - name: Run examples (Windows)
+        if: runner.os == 'Windows'
+        run: |
+          $env:DOWHY_PYTHON = "$PWD\.venv-dowhy\Scripts\python.exe"
+          .venv\Scripts\python.exe scripts\run_examples.py

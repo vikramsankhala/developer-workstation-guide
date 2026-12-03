@@ -1,0 +1,1 @@
+{'Intercept': 6.3, 'prior': 0.68, 'att': 0.21}

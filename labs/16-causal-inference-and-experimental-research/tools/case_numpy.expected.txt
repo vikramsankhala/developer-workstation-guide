@@ -1,0 +1,1 @@
+['wait' 'course' 'course' 'wait' 'course' 'course'] 30

@@ -1,0 +1,5 @@
+# Separate environment for labs/16 tools/case_dowhy.py
+dowhy==0.14
+networkx==3.4.2
+numpy
+pandas

@@ -1,0 +1,2 @@
+{'ok': False, 'why': 'Not enough periods for the busiest teacher or class'}
+{'ok': True, 'plan': [[0, '7A', 'science', 'Khan'], [1, '7B', 'maths', 'Iyer'], [1, '8A', 'science', 'Khan'], [2, '7A', 'maths', 'Iyer'], [2, '8A', 'art', 'Das']]}

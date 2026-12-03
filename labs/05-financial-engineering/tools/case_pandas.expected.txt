@@ -1,0 +1,4 @@
+   ref   book   bank      _merge
+1    2  700.0  750.0        both
+2    3  900.0    NaN   left_only
+3    4    NaN  100.0  right_only

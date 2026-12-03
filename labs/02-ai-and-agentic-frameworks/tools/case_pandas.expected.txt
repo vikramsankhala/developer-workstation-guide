@@ -1,0 +1,5 @@
+topic
+hostel    1.0
+visa      1.0
+fee       0.0
+Name: escalated, dtype: float64

@@ -1,0 +1,435 @@
+lab,laboratory,software,cost,route,test_status,example_file
+01,Core developer utilities,uv,Free,Lite · Scoop,not run,
+01,Core developer utilities,nodejs-lts,Free,Lite · Scoop,not run,
+01,Core developer utilities,pnpm,Free,Lite · Scoop,not run,
+01,Core developer utilities,7zip,Free,Lite · Scoop,not run,
+01,Core developer utilities,jq,Free,Lite · Scoop,not run,
+01,Core developer utilities,ripgrep,Free,Lite · Scoop,not run,
+01,Core developer utilities,fd,Free,Lite · Scoop,not run,
+01,Core developer utilities,fzf,Free,Lite · Scoop,not run,
+01,Core developer utilities,ruff,Free,Lite · Scoop,not run,
+01,Core developer utilities,sqlite,Free,Lite · Scoop,not run,
+01,Core developer utilities,duckdb,Free,Lite · Scoop,not run,
+01,Core developer utilities,cmake,Free,Lite · Scoop,not run,
+01,Core developer utilities,ninja,Free,Lite · Scoop,not run,
+01,Core developer utilities,pandoc,Free,Lite · Scoop,not run,
+01,Core developer utilities,git,Free,Lite · Scoop,not run,
+01,Core developer utilities,vscode,Free,Lite · Scoop,not run,
+01,Core developer utilities,gh,Free tier,Lite · Scoop,not run,
+02,AI and agentic frameworks,numpy,Free,Lite · Python wheel,ran on Linux,labs/02-ai-and-agentic-frameworks/tools/case_numpy.py
+02,AI and agentic frameworks,pandas,Free,Lite · Python wheel,ran on Linux,labs/02-ai-and-agentic-frameworks/tools/case_pandas.py
+02,AI and agentic frameworks,scikit-learn,Free,Lite · Python wheel,ran on Linux,labs/02-ai-and-agentic-frameworks/tools/case_scikit-learn.py
+02,AI and agentic frameworks,fastapi,Free,Lite · Python wheel,ran on Linux,labs/02-ai-and-agentic-frameworks/tools/case_fastapi.py
+02,AI and agentic frameworks,uvicorn,Free,Lite · Python wheel,not run,
+02,AI and agentic frameworks,streamlit,Free,Lite · Python wheel,not run,
+02,AI and agentic frameworks,langgraph,Free,Lite · Python wheel,ran on Linux,labs/02-ai-and-agentic-frameworks/tools/case_langgraph.py
+02,AI and agentic frameworks,langchain,Free,Lite · Python wheel,ran on Linux,labs/02-ai-and-agentic-frameworks/tools/case_langchain.py
+02,AI and agentic frameworks,mcp,Free,Lite · Python wheel,ran on Linux,labs/02-ai-and-agentic-frameworks/tools/case_mcp.py
+02,AI and agentic frameworks,pydantic-ai,Free,Lite · Python wheel,ran on Linux,labs/02-ai-and-agentic-frameworks/tools/case_pydantic-ai.py
+02,AI and agentic frameworks,onnxruntime,Free,Lite · Python wheel,not run,
+02,AI and agentic frameworks,pypdf,Free,Lite · Python wheel,ran on Linux,labs/02-ai-and-agentic-frameworks/tools/case_pypdf.py
+02,AI and agentic frameworks,python-dotenv,Free,Lite · Python wheel,ran on Linux,labs/02-ai-and-agentic-frameworks/tools/case_python-dotenv.py
+02,AI and agentic frameworks,llama-index,Free,Full · Python wheel,ran on Linux,labs/02-ai-and-agentic-frameworks/tools/case_llama-index.py
+02,AI and agentic frameworks,google-adk,Free,Full · Python wheel,not run,
+02,AI and agentic frameworks,openvino,Free,Full · Python wheel,not run,
+02,AI and agentic frameworks,transformers,Free,Full · Python wheel,not run,
+02,AI and agentic frameworks,sentence-transformers,Free,Full · Python wheel,not run,
+02,AI and agentic frameworks,ragas,Free,Full · Python wheel,not run,
+02,AI and agentic frameworks,mlflow,Free,Full · Python wheel,ran on Linux,labs/02-ai-and-agentic-frameworks/tools/case_mlflow.py
+02,AI and agentic frameworks,torch,Free,Full · Python wheel,not run,
+02,AI and agentic frameworks,docling,Free,Full · Python wheel,not run,
+02,AI and agentic frameworks,tensorflow,Free,Full · Python wheel,not run,
+02,AI and agentic frameworks,google-genai,Free tier,Lite · Python wheel,not run,
+02,AI and agentic frameworks,openai,Paid,Lite · Python wheel,not run,
+02,AI and agentic frameworks,anthropic,Paid,Lite · Python wheel,not run,
+03,Mathematics and scientific computing,julia,Free,Lite · Scoop,not run,
+03,Mathematics and scientific computing,numpy,Free,Lite · Python wheel,ran on Linux,labs/03-mathematics-and-scientific-computing/tools/case_numpy.py
+03,Mathematics and scientific computing,scipy,Free,Lite · Python wheel,ran on Linux,labs/03-mathematics-and-scientific-computing/tools/case_scipy.py
+03,Mathematics and scientific computing,sympy,Free,Lite · Python wheel,ran on Linux,labs/03-mathematics-and-scientific-computing/tools/case_sympy.py
+03,Mathematics and scientific computing,matplotlib,Free,Lite · Python wheel,ran on Linux,labs/03-mathematics-and-scientific-computing/tools/case_matplotlib.py
+03,Mathematics and scientific computing,jupyterlab,Free,Lite · Python wheel,not run,
+03,Mathematics and scientific computing,cvxpy,Free,Lite · Python wheel,ran on Linux,labs/03-mathematics-and-scientific-computing/tools/case_cvxpy.py
+03,Mathematics and scientific computing,ortools,Free,Lite · Python wheel,ran on Linux,labs/03-mathematics-and-scientific-computing/tools/case_ortools.py
+03,Mathematics and scientific computing,pyomo,Free,Lite · Python wheel,ran on Linux,labs/03-mathematics-and-scientific-computing/tools/case_pyomo.py
+03,Mathematics and scientific computing,highspy,Free,Lite · Python wheel,ran on Linux,labs/03-mathematics-and-scientific-computing/tools/case_highspy.py
+03,Mathematics and scientific computing,z3-solver,Free,Lite · Python wheel,ran on Linux,labs/03-mathematics-and-scientific-computing/tools/case_z3-solver.py
+03,Mathematics and scientific computing,networkx,Free,Lite · Python wheel,ran on Linux,labs/03-mathematics-and-scientific-computing/tools/case_networkx.py
+03,Mathematics and scientific computing,mpmath,Free,Lite · Python wheel,ran on Linux,labs/03-mathematics-and-scientific-computing/tools/case_mpmath.py
+03,Mathematics and scientific computing,pytest,Free,Lite · Python wheel,ran on Linux,labs/03-mathematics-and-scientific-computing/tools/case_pytest.py
+04,Quantum computing,qiskit,Free,Lite · Python wheel,ran on Linux,labs/04-quantum-computing/tools/case_qiskit.py
+04,Quantum computing,qiskit-aer,Free,Lite · Python wheel,ran on Linux,labs/04-quantum-computing/tools/case_qiskit-aer.py
+04,Quantum computing,cirq,Free,Lite · Python wheel,ran on Linux,labs/04-quantum-computing/tools/case_cirq.py
+04,Quantum computing,pennylane,Free,Lite · Python wheel,ran on Linux,labs/04-quantum-computing/tools/case_pennylane.py
+04,Quantum computing,qutip,Free,Lite · Python wheel,ran on Linux,labs/04-quantum-computing/tools/case_qutip.py
+04,Quantum computing,amazon-braket-sdk,Free tier,Lite · Python wheel,ran on Linux,labs/04-quantum-computing/tools/case_amazon-braket-sdk.py
+05,Financial engineering,QuantLib,Free,Lite · Python wheel,ran on Linux,labs/05-financial-engineering/tools/case_quantlib.py
+05,Financial engineering,PyPortfolioOpt,Free,Lite · Python wheel,ran on Linux,labs/05-financial-engineering/tools/case_pyportfolioopt.py
+05,Financial engineering,statsmodels,Free,Lite · Python wheel,ran on Linux,labs/05-financial-engineering/tools/case_statsmodels.py
+05,Financial engineering,arch,Free,Lite · Python wheel,ran on Linux,labs/05-financial-engineering/tools/case_arch.py
+05,Financial engineering,backtrader,Free,Lite · Python wheel,not run,
+05,Financial engineering,lifelines,Free,Lite · Python wheel,ran on Linux,labs/05-financial-engineering/tools/case_lifelines.py
+05,Financial engineering,simpy,Free,Lite · Python wheel,ran on Linux,labs/05-financial-engineering/tools/case_simpy.py
+05,Financial engineering,pandas,Free,Lite · Python wheel,ran on Linux,labs/05-financial-engineering/tools/case_pandas.py
+05,Financial engineering,plotly,Free,Lite · Python wheel,ran on Linux,labs/05-financial-engineering/tools/case_plotly.py
+05,Financial engineering,openpyxl,Free,Lite · Python wheel,ran on Linux,labs/05-financial-engineering/tools/case_openpyxl.py
+05,Financial engineering,riskfolio-lib,Free,Full · Python wheel,not run,
+05,Financial engineering,pymc,Free,Full · Python wheel,not run,
+05,Financial engineering,yfinance,Free tier,Lite · Python wheel,not run,
+06,Audio and sound engineering,ffmpeg,Free,Lite · Scoop,not run,
+06,Audio and sound engineering,audacity,Free,Lite · Scoop,not run,
+06,Audio and sound engineering,numpy,Free,Lite · Python wheel,ran on Linux,labs/06-audio-and-sound-engineering/tools/case_numpy.py
+06,Audio and sound engineering,scipy,Free,Lite · Python wheel,ran on Linux,labs/06-audio-and-sound-engineering/tools/case_scipy.py
+06,Audio and sound engineering,soundfile,Free,Lite · Python wheel,ran on Linux,labs/06-audio-and-sound-engineering/tools/case_soundfile.py
+06,Audio and sound engineering,pydub,Free,Lite · Python wheel,ran on Linux,labs/06-audio-and-sound-engineering/tools/case_pydub.py
+06,Audio and sound engineering,librosa,Free,Full · Python wheel,ran on Linux,labs/06-audio-and-sound-engineering/tools/case_librosa.py
+06,Audio and sound engineering,sounddevice,Free,Full · Python wheel,not run,
+06,Audio and sound engineering,music21,Free,Full · Python wheel,ran on Linux,labs/06-audio-and-sound-engineering/tools/case_music21.py
+06,Audio and sound engineering,faster-whisper,Free,Full · Python wheel,not run,
+06,Audio and sound engineering,vosk,Free,Full · Python wheel,not run,
+06,Audio and sound engineering,pyttsx3,Free,Full · Python wheel,not run,
+07,Video production and editing,ffmpeg,Free,Lite · Scoop,not run,
+07,Video production and editing,vlc,Free,Lite · Scoop,not run,
+07,Video production and editing,obs-studio,Free,Lite · Scoop,not run,
+07,Video production and editing,kdenlive,Free,Lite · Scoop,not run,
+07,Video production and editing,moviepy,Free,Lite · Python wheel,ran on Linux,labs/07-video-production-and-editing/tools/case_moviepy.py
+07,Video production and editing,imageio,Free,Lite · Python wheel,ran on Linux,labs/07-video-production-and-editing/tools/case_imageio.py
+07,Video production and editing,imageio-ffmpeg,Free,Lite · Python wheel,ran on Linux,labs/07-video-production-and-editing/tools/case_imageio-ffmpeg.py
+07,Video production and editing,shotcut,Free,Full · Scoop,not run,
+07,Video production and editing,handbrake,Free,Full · Scoop,not run,
+07,Video production and editing,subtitle-edit,Free,Full · Scoop,not run,
+07,Video production and editing,sharex,Free,Full · Scoop,not run,
+07,Video production and editing,screentogif,Free,Full · Scoop,not run,
+07,Video production and editing,av,Free,Full · Python wheel,ran on Linux,labs/07-video-production-and-editing/tools/case_av.py
+07,Video production and editing,opencv-python,Free,Full · Python wheel,ran on Linux,labs/07-video-production-and-editing/tools/case_opencv-python.py
+07,Video production and editing,scenedetect,Free,Full · Python wheel,ran on Linux,labs/07-video-production-and-editing/tools/case_scenedetect.py
+07,Video production and editing,webvtt-py,Free,Full · Python wheel,ran on Linux,labs/07-video-production-and-editing/tools/case_webvtt-py.py
+08,Graphics and digital design,gimp,Free,Lite · Scoop,not run,
+08,Graphics and digital design,inkscape,Free,Lite · Scoop,not run,
+08,Graphics and digital design,imagemagick,Free,Lite · Scoop,not run,
+08,Graphics and digital design,pillow,Free,Lite · Python wheel,ran on Linux,labs/08-graphics-and-digital-design/tools/case_pillow.py
+08,Graphics and digital design,svgwrite,Free,Lite · Python wheel,ran on Linux,labs/08-graphics-and-digital-design/tools/case_svgwrite.py
+08,Graphics and digital design,krita,Free,Full · Scoop,not run,
+08,Graphics and digital design,draw.io,Free,Full · Scoop,not run,
+08,Graphics and digital design,scikit-image,Free,Full · Python wheel,ran on Linux,labs/08-graphics-and-digital-design/tools/case_scikit-image.py
+08,Graphics and digital design,cairosvg,Free,Full · Python wheel,ran on Linux,labs/08-graphics-and-digital-design/tools/case_cairosvg.py
+08,Graphics and digital design,opencv-python,Free,Full · Python wheel,ran on Linux,labs/08-graphics-and-digital-design/tools/case_opencv-python.py
+09,Scientific and mathematical animation,ffmpeg,Free,Lite · Scoop,not run,
+09,Scientific and mathematical animation,graphviz,Free,Lite · Scoop,not run,
+09,Scientific and mathematical animation,numpy,Free,Lite · Python wheel,ran on Linux,labs/09-scientific-and-mathematical-animation/tools/case_numpy.py
+09,Scientific and mathematical animation,matplotlib,Free,Lite · Python wheel,ran on Linux,labs/09-scientific-and-mathematical-animation/tools/case_matplotlib.py
+09,Scientific and mathematical animation,sympy,Free,Lite · Python wheel,ran on Linux,labs/09-scientific-and-mathematical-animation/tools/case_sympy.py
+09,Scientific and mathematical animation,pillow,Free,Lite · Python wheel,ran on Linux,labs/09-scientific-and-mathematical-animation/tools/case_pillow.py
+09,Scientific and mathematical animation,miktex,Free,Full · Scoop,not run,
+09,Scientific and mathematical animation,manim,Free,Full · Python wheel,not run,
+09,Scientific and mathematical animation,plotly,Free,Full · Python wheel,ran on Linux,labs/09-scientific-and-mathematical-animation/tools/case_plotly.py
+09,Scientific and mathematical animation,bokeh,Free,Full · Python wheel,ran on Linux,labs/09-scientific-and-mathematical-animation/tools/case_bokeh.py
+09,Scientific and mathematical animation,vpython,Free,Full · Python wheel,not run,
+10,Publishing and educational content,pandoc,Free,Lite · Scoop,not run,
+10,Publishing and educational content,quarto,Free,Lite · Scoop,not run,
+10,Publishing and educational content,typst,Free,Lite · Scoop,not run,
+10,Publishing and educational content,python-docx,Free,Lite · Python wheel,ran on Linux,labs/10-publishing-and-educational-content/tools/case_python-docx.py
+10,Publishing and educational content,python-pptx,Free,Lite · Python wheel,ran on Linux,labs/10-publishing-and-educational-content/tools/case_python-pptx.py
+10,Publishing and educational content,reportlab,Free,Lite · Python wheel,ran on Linux,labs/10-publishing-and-educational-content/tools/case_reportlab.py
+10,Publishing and educational content,pypdf,Free,Lite · Python wheel,ran on Linux,labs/10-publishing-and-educational-content/tools/case_pypdf.py
+10,Publishing and educational content,openpyxl,Free,Lite · Python wheel,ran on Linux,labs/10-publishing-and-educational-content/tools/case_openpyxl.py
+10,Publishing and educational content,jinja2,Free,Lite · Python wheel,ran on Linux,labs/10-publishing-and-educational-content/tools/case_jinja2.py
+10,Publishing and educational content,libreoffice,Free,Full · Scoop,not run,
+10,Publishing and educational content,scribus,Free,Full · Scoop,not run,
+10,Publishing and educational content,zotero,Free,Full · Scoop,not run,
+10,Publishing and educational content,miktex,Free,Full · Scoop,not run,
+10,Publishing and educational content,jupyter-book,Free,Full · Python wheel,not run,
+10,Publishing and educational content,mkdocs,Free,Full · Python wheel,not run,
+10,Publishing and educational content,sphinx,Free,Full · Python wheel,not run,
+10,Publishing and educational content,pdfplumber,Free,Full · Python wheel,ran on Linux,labs/10-publishing-and-educational-content/tools/case_pdfplumber.py
+10,Publishing and educational content,pymupdf,Free,Full · Python wheel,ran on Linux,labs/10-publishing-and-educational-content/tools/case_pymupdf.py
+11,Automated multimedia production,ffmpeg,Free,Lite · Scoop,not run,
+11,Automated multimedia production,imagemagick,Free,Lite · Scoop,not run,
+11,Automated multimedia production,pillow,Free,Lite · Python wheel,ran on Linux,labs/11-automated-multimedia-production/tools/case_pillow.py
+11,Automated multimedia production,numpy,Free,Lite · Python wheel,ran on Linux,labs/11-automated-multimedia-production/tools/case_numpy.py
+11,Automated multimedia production,moviepy,Free,Lite · Python wheel,ran on Linux,labs/11-automated-multimedia-production/tools/case_moviepy.py
+11,Automated multimedia production,pydub,Free,Lite · Python wheel,ran on Linux,labs/11-automated-multimedia-production/tools/case_pydub.py
+11,Automated multimedia production,python-pptx,Free,Lite · Python wheel,ran on Linux,labs/11-automated-multimedia-production/tools/case_python-pptx.py
+11,Automated multimedia production,reportlab,Free,Lite · Python wheel,ran on Linux,labs/11-automated-multimedia-production/tools/case_reportlab.py
+11,Automated multimedia production,tesseract,Free,Full · Scoop,not run,
+11,Automated multimedia production,opencv-python,Free,Full · Python wheel,ran on Linux,labs/11-automated-multimedia-production/tools/case_opencv-python.py
+11,Automated multimedia production,faster-whisper,Free,Full · Python wheel,not run,
+11,Automated multimedia production,pyttsx3,Free,Full · Python wheel,not run,
+11,Automated multimedia production,pytesseract,Free,Full · Python wheel,ran on Linux,labs/11-automated-multimedia-production/tools/case_pytesseract.py
+12,Education and learning management,anki,Free,Lite · Scoop,not run,
+12,Education and learning management,xournalplusplus,Free,Lite · Scoop,not run,
+12,Education and learning management,jupyterlab,Free,Lite · Python wheel,not run,
+12,Education and learning management,ipywidgets,Free,Lite · Python wheel,ran on Linux,labs/12-education-and-learning-management/tools/case_ipywidgets.py
+12,Education and learning management,nbgrader,Free,Full · Python wheel,not run,
+12,Education and learning management,Moodle,Free,Manual / server / web,not run,
+12,Education and learning management,Open edX,Free,Manual / server / web,not run,
+12,Education and learning management,Kolibri,Free,Manual / server / web,not run,
+12,Education and learning management,eXeLearning,Free,Manual / server / web,not run,
+12,Education and learning management,PhET,Free,Manual / server / web,not run,
+12,Education and learning management,Scratch,Free,Manual / server / web,not run,
+12,Education and learning management,Blockly,Free,Manual / server / web,not run,
+12,Education and learning management,GCompris,Free,Manual / server / web,not run,
+12,Education and learning management,OpenBoard,Free,Manual / server / web,not run,
+12,Education and learning management,Chamilo,Free,Manual / server / web,not run,
+12,Education and learning management,JupyterHub,Free,Manual / server / web,not run,
+12,Education and learning management,H5P,Free tier,Manual / server / web,not run,
+12,Education and learning management,GeoGebra,Free tier,Manual / server / web,not run,
+13,Professional training and instructional design,jinja2,Free,Lite · Python wheel,ran on Linux,labs/13-professional-training-and-instructional-design/tools/case_jinja2.py
+13,Professional training and instructional design,markdown,Free,Lite · Python wheel,ran on Linux,labs/13-professional-training-and-instructional-design/tools/case_markdown.py
+13,Professional training and instructional design,nbgrader,Free,Full · Python wheel,not run,
+13,Professional training and instructional design,mkdocs,Free,Full · Python wheel,not run,
+13,Professional training and instructional design,Lumi,Free,Manual / server / web,not run,
+13,Professional training and instructional design,Adapt,Free,Manual / server / web,not run,
+13,Professional training and instructional design,Twine,Free,Manual / server / web,not run,
+13,Professional training and instructional design,RenPy,Free,Manual / server / web,not run,
+13,Professional training and instructional design,Godot,Free,Manual / server / web,not run,
+13,Professional training and instructional design,Reveal.js,Free,Manual / server / web,not run,
+13,Professional training and instructional design,Slidev,Free,Manual / server / web,not run,
+13,Professional training and instructional design,Marp,Free,Manual / server / web,not run,
+13,Professional training and instructional design,PrairieLearn,Free,Manual / server / web,not run,
+13,Professional training and instructional design,STACK,Free,Manual / server / web,not run,
+13,Professional training and instructional design,Numbas,Free,Manual / server / web,not run,
+13,Professional training and instructional design,GDevelop,Free tier,Manual / server / web,not run,
+13,Professional training and instructional design,TAO,Free tier,Manual / server / web,not run,
+13,Professional training and instructional design,SCORM Cloud,Free tier,Manual / server / web,not run,
+13,Professional training and instructional design,Learning Locker,Free tier,Manual / server / web,not run,
+14,Academic research and literature review,zotero,Free,Lite · Scoop,not run,
+14,Academic research and literature review,jabref,Free,Lite · Scoop,not run,
+14,Academic research and literature review,habanero,Free,Lite · Python wheel,not run,
+14,Academic research and literature review,pandas,Free,Lite · Python wheel,ran on Linux,labs/14-academic-research-and-literature-review/tools/case_pandas.py
+14,Academic research and literature review,networkx,Free,Lite · Python wheel,ran on Linux,labs/14-academic-research-and-literature-review/tools/case_networkx.py
+14,Academic research and literature review,pymupdf,Free,Lite · Python wheel,ran on Linux,labs/14-academic-research-and-literature-review/tools/case_pymupdf.py
+14,Academic research and literature review,asreview,Free,Full · Python wheel,not run,
+14,Academic research and literature review,scikit-learn,Free,Full · Python wheel,ran on Linux,labs/14-academic-research-and-literature-review/tools/case_scikit-learn.py
+14,Academic research and literature review,biopython,Free,Full · Python wheel,not run,
+14,Academic research and literature review,VOSviewer,Free,Manual / server / web,not run,
+14,Academic research and literature review,Bibliometrix,Free,Manual / server / web,not run,
+14,Academic research and literature review,OpenRefine,Free,Manual / server / web,not run,
+14,Academic research and literature review,Taguette,Free,Manual / server / web,not run,
+14,Academic research and literature review,QualCoder,Free,Manual / server / web,not run,
+14,Academic research and literature review,CATMA,Free,Manual / server / web,not run,
+14,Academic research and literature review,Voyant,Free,Manual / server / web,not run,
+14,Academic research and literature review,AntConc,Free,Manual / server / web,not run,
+14,Academic research and literature review,Logseq,Free,Manual / server / web,not run,
+14,Academic research and literature review,GROBID,Free,Manual / server / web,not run,
+14,Academic research and literature review,Docling,Free,Manual / server / web,not run,
+14,Academic research and literature review,Crossref,Free,Manual / server / web,not run,
+14,Academic research and literature review,Europe PMC,Free,Manual / server / web,not run,
+14,Academic research and literature review,PubMed,Free,Manual / server / web,not run,
+14,Academic research and literature review,arXiv,Free,Manual / server / web,not run,
+14,Academic research and literature review,Unpaywall,Free,Manual / server / web,not run,
+14,Academic research and literature review,pyalex,Free tier,Lite · Python wheel,not run,
+14,Academic research and literature review,CiteSpace,Free tier,Manual / server / web,not run,
+14,Academic research and literature review,Rayyan,Free tier,Manual / server / web,not run,
+14,Academic research and literature review,Obsidian,Free tier,Manual / server / web,not run,
+14,Academic research and literature review,Mendeley,Free tier,Manual / server / web,not run,
+14,Academic research and literature review,OpenAlex,Free tier,Manual / server / web,not run,
+14,Academic research and literature review,Semantic Scholar,Free tier,Manual / server / web,not run,
+14,Academic research and literature review,EPPI-Reviewer,Paid,Manual / server / web,not run,
+15,Statistical research and econometrics,r,Free,Lite · Scoop,not run,
+15,Statistical research and econometrics,numpy,Free,Lite · Python wheel,ran on Linux,labs/15-statistical-research-and-econometrics/tools/case_numpy.py
+15,Statistical research and econometrics,scipy,Free,Lite · Python wheel,ran on Linux,labs/15-statistical-research-and-econometrics/tools/case_scipy.py
+15,Statistical research and econometrics,pandas,Free,Lite · Python wheel,ran on Linux,labs/15-statistical-research-and-econometrics/tools/case_pandas.py
+15,Statistical research and econometrics,statsmodels,Free,Lite · Python wheel,ran on Linux,labs/15-statistical-research-and-econometrics/tools/case_statsmodels.py
+15,Statistical research and econometrics,pingouin,Free,Lite · Python wheel,ran on Linux,labs/15-statistical-research-and-econometrics/tools/case_pingouin.py
+15,Statistical research and econometrics,rstudio,Free,Full · Scoop,not run,
+15,Statistical research and econometrics,pymc,Free,Full · Python wheel,not run,
+15,Statistical research and econometrics,arviz,Free,Full · Python wheel,ran on Linux,labs/15-statistical-research-and-econometrics/tools/case_arviz.py
+15,Statistical research and econometrics,semopy,Free,Full · Python wheel,not run,
+15,Statistical research and econometrics,lifelines,Free,Full · Python wheel,ran on Linux,labs/15-statistical-research-and-econometrics/tools/case_lifelines.py
+15,Statistical research and econometrics,scikit-posthocs,Free,Full · Python wheel,ran on Linux,labs/15-statistical-research-and-econometrics/tools/case_scikit-posthocs.py
+15,Statistical research and econometrics,RStudio,Free,Manual / server / web,not run,
+15,Statistical research and econometrics,JASP,Free,Manual / server / web,not run,
+15,Statistical research and econometrics,PSPP,Free,Manual / server / web,not run,
+15,Statistical research and econometrics,Gretl,Free,Manual / server / web,not run,
+15,Statistical research and econometrics,Octave,Free,Manual / server / web,not run,
+15,Statistical research and econometrics,Stan,Free,Manual / server / web,not run,
+15,Statistical research and econometrics,NumPyro,Free,Manual / server / web,not run,
+15,Statistical research and econometrics,Pyro,Free,Manual / server / web,not run,
+15,Statistical research and econometrics,G*Power,Free,Manual / server / web,not run,
+15,Statistical research and econometrics,"R packages (lavaan, seminr, cSEM, psych, mice, metafor, meta, pwr)",Free,Manual / server / web,not run,
+15,Statistical research and econometrics,jamovi,Free tier,Manual / server / web,not run,
+16,Causal inference and experimental research,numpy,Free,Lite · Python wheel,ran on Linux,labs/16-causal-inference-and-experimental-research/tools/case_numpy.py
+16,Causal inference and experimental research,pandas,Free,Lite · Python wheel,ran on Linux,labs/16-causal-inference-and-experimental-research/tools/case_pandas.py
+16,Causal inference and experimental research,networkx,Free,Lite · Python wheel,ran on Linux,labs/16-causal-inference-and-experimental-research/tools/case_networkx.py
+16,Causal inference and experimental research,dowhy,Free,Lite · Python wheel,ran on Linux,labs/16-causal-inference-and-experimental-research/tools/case_dowhy.py
+16,Causal inference and experimental research,econml,Free,Full · Python wheel,not run,
+16,Causal inference and experimental research,doubleml,Free,Full · Python wheel,not run,
+16,Causal inference and experimental research,causal-learn,Free,Full · Python wheel,ran on Linux,labs/16-causal-inference-and-experimental-research/tools/case_causal-learn.py
+16,Causal inference and experimental research,pgmpy,Free,Full · Python wheel,ran on Linux,labs/16-causal-inference-and-experimental-research/tools/case_pgmpy.py
+16,Causal inference and experimental research,CausalML,Free,Manual / server / web,not run,
+16,Causal inference and experimental research,CausalNex,Free,Manual / server / web,not run,
+16,Causal inference and experimental research,Tigramite,Free,Manual / server / web,not run,
+16,Causal inference and experimental research,MatchIt / dagitty / OpenMx,Free,Manual / server / web,not run,
+16,Causal inference and experimental research,TwoSampleMR,Free,Manual / server / web,not run,
+16,Causal inference and experimental research,MendelianRandomization,Free,Manual / server / web,not run,
+16,Causal inference and experimental research,OpenSesame,Free,Manual / server / web,not run,
+16,Causal inference and experimental research,jsPsych,Free,Manual / server / web,not run,
+16,Causal inference and experimental research,PsychoPy,Free tier,Manual / server / web,not run,
+17,Scientific and engineering simulation,paraview,Free,Full · Scoop,not run,
+17,Scientific and engineering simulation,numpy,Free,Lite · Python wheel,ran on Linux,labs/17-scientific-and-engineering-simulation/tools/case_numpy.py
+17,Scientific and engineering simulation,scipy,Free,Lite · Python wheel,ran on Linux,labs/17-scientific-and-engineering-simulation/tools/case_scipy.py
+17,Scientific and engineering simulation,simpy,Free,Lite · Python wheel,ran on Linux,labs/17-scientific-and-engineering-simulation/tools/case_simpy.py
+17,Scientific and engineering simulation,coolprop,Free,Lite · Python wheel,ran on Linux,labs/17-scientific-and-engineering-simulation/tools/case_coolprop.py
+17,Scientific and engineering simulation,openmdao,Free,Full · Python wheel,ran on Linux,labs/17-scientific-and-engineering-simulation/tools/case_openmdao.py
+17,Scientific and engineering simulation,cantera,Free,Full · Python wheel,ran on Linux,labs/17-scientific-and-engineering-simulation/tools/case_cantera.py
+17,Scientific and engineering simulation,mesa,Free,Full · Python wheel,not run,
+17,Scientific and engineering simulation,pybamm,Free,Full · Python wheel,ran on Linux,labs/17-scientific-and-engineering-simulation/tools/case_pybamm.py
+17,Scientific and engineering simulation,OpenFOAM,Free,Manual / server / web,not run,
+17,Scientific and engineering simulation,FEniCSx,Free,Manual / server / web,not run,
+17,Scientific and engineering simulation,FreeFEM,Free,Manual / server / web,not run,
+17,Scientific and engineering simulation,CalculiX,Free,Manual / server / web,not run,
+17,Scientific and engineering simulation,Code_Aster,Free,Manual / server / web,not run,
+17,Scientific and engineering simulation,Elmer,Free,Manual / server / web,not run,
+17,Scientific and engineering simulation,Gmsh,Free,Manual / server / web,not run,
+17,Scientific and engineering simulation,ParaView,Free,Manual / server / web,not run,
+17,Scientific and engineering simulation,OpenModelica,Free,Manual / server / web,not run,
+17,Scientific and engineering simulation,Scilab / Xcos,Free,Manual / server / web,not run,
+17,Scientific and engineering simulation,OpenSees,Free,Manual / server / web,not run,
+17,Scientific and engineering simulation,NetLogo,Free,Manual / server / web,not run,
+17,Scientific and engineering simulation,SUMO,Free,Manual / server / web,not run,
+17,Scientific and engineering simulation,EnergyPlus,Free,Manual / server / web,not run,
+18,Electronics and semiconductor R&D,kicad,Free,Lite · Scoop,not run,
+18,Electronics and semiconductor R&D,amaranth,Free,Lite · Python wheel,ran on Linux,labs/18-electronics-and-semiconductor-r-d/tools/case_amaranth.py
+18,Electronics and semiconductor R&D,cocotb,Free,Lite · Python wheel,not run,
+18,Electronics and semiconductor R&D,pyserial,Free,Full · Python wheel,ran on Linux,labs/18-electronics-and-semiconductor-r-d/tools/case_pyserial.py
+18,Electronics and semiconductor R&D,LTspice,Free,Manual / server / web,not run,
+18,Electronics and semiconductor R&D,ngspice,Free,Manual / server / web,not run,
+18,Electronics and semiconductor R&D,Qucs-S,Free,Manual / server / web,not run,
+18,Electronics and semiconductor R&D,Digital,Free,Manual / server / web,not run,
+18,Electronics and semiconductor R&D,Logisim Evolution,Free,Manual / server / web,not run,
+18,Electronics and semiconductor R&D,Yosys,Free,Manual / server / web,not run,
+18,Electronics and semiconductor R&D,Verilator,Free,Manual / server / web,not run,
+18,Electronics and semiconductor R&D,Icarus Verilog,Free,Manual / server / web,not run,
+18,Electronics and semiconductor R&D,GHDL,Free,Manual / server / web,not run,
+18,Electronics and semiconductor R&D,GTKWave,Free,Manual / server / web,not run,
+18,Electronics and semiconductor R&D,OpenROAD,Free,Manual / server / web,not run,
+18,Electronics and semiconductor R&D,OpenLane,Free,Manual / server / web,not run,
+18,Electronics and semiconductor R&D,Magic,Free,Manual / server / web,not run,
+18,Electronics and semiconductor R&D,KLayout,Free,Manual / server / web,not run,
+18,Electronics and semiconductor R&D,Chisel,Free,Manual / server / web,not run,
+18,Electronics and semiconductor R&D,PlatformIO,Free,Manual / server / web,not run,
+18,Electronics and semiconductor R&D,ESP-IDF,Free,Manual / server / web,not run,
+18,Electronics and semiconductor R&D,Zephyr,Free,Manual / server / web,not run,
+18,Electronics and semiconductor R&D,FreeRTOS,Free,Manual / server / web,not run,
+18,Electronics and semiconductor R&D,QEMU,Free,Manual / server / web,not run,
+18,Electronics and semiconductor R&D,Renode,Free,Manual / server / web,not run,
+18,Electronics and semiconductor R&D,RISC-V GNU,Free,Manual / server / web,not run,
+18,Electronics and semiconductor R&D,Arduino,Free tier,Manual / server / web,not run,
+19,Advanced mathematics and formal verification,sympy,Free,Lite · Python wheel,ran on Linux,labs/19-advanced-mathematics-and-formal-verification/tools/case_sympy.py
+19,Advanced mathematics and formal verification,z3-solver,Free,Lite · Python wheel,ran on Linux,labs/19-advanced-mathematics-and-formal-verification/tools/case_z3-solver.py
+19,Advanced mathematics and formal verification,mpmath,Free,Lite · Python wheel,ran on Linux,labs/19-advanced-mathematics-and-formal-verification/tools/case_mpmath.py
+19,Advanced mathematics and formal verification,cvc5,Free,Full · Python wheel,ran on Linux,labs/19-advanced-mathematics-and-formal-verification/tools/case_cvc5.py
+19,Advanced mathematics and formal verification,Lean / Mathlib,Free,Manual / server / web,not run,
+19,Advanced mathematics and formal verification,Rocq,Free,Manual / server / web,not run,
+19,Advanced mathematics and formal verification,Isabelle,Free,Manual / server / web,not run,
+19,Advanced mathematics and formal verification,Agda,Free,Manual / server / web,not run,
+19,Advanced mathematics and formal verification,Prover9,Free,Manual / server / web,not run,
+19,Advanced mathematics and formal verification,Vampire,Free,Manual / server / web,not run,
+19,Advanced mathematics and formal verification,SageMath,Free,Manual / server / web,not run,
+19,Advanced mathematics and formal verification,Maxima,Free,Manual / server / web,not run,
+19,Advanced mathematics and formal verification,GAP,Free,Manual / server / web,not run,
+19,Advanced mathematics and formal verification,PARI/GP,Free,Manual / server / web,not run,
+19,Advanced mathematics and formal verification,Singular,Free,Manual / server / web,not run,
+19,Advanced mathematics and formal verification,Macaulay2,Free,Manual / server / web,not run,
+19,Advanced mathematics and formal verification,Oscar / Nemo,Free,Manual / server / web,not run,
+19,Advanced mathematics and formal verification,TLA+,Free,Manual / server / web,not run,
+19,Advanced mathematics and formal verification,Alloy,Free,Manual / server / web,not run,
+19,Advanced mathematics and formal verification,Wolfram Engine,Free tier,Manual / server / web,not run,
+20,Bioinformatics and healthcare research,biopython,Free,Lite · Python wheel,ran on Linux,labs/20-bioinformatics-and-healthcare-research/tools/case_biopython.py
+20,Bioinformatics and healthcare research,numpy,Free,Lite · Python wheel,ran on Linux,labs/20-bioinformatics-and-healthcare-research/tools/case_numpy.py
+20,Bioinformatics and healthcare research,scipy,Free,Lite · Python wheel,ran on Linux,labs/20-bioinformatics-and-healthcare-research/tools/case_scipy.py
+20,Bioinformatics and healthcare research,neurokit2,Free,Lite · Python wheel,ran on Linux,labs/20-bioinformatics-and-healthcare-research/tools/case_neurokit2.py
+20,Bioinformatics and healthcare research,wfdb,Free,Lite · Python wheel,ran on Linux,labs/20-bioinformatics-and-healthcare-research/tools/case_wfdb.py
+20,Bioinformatics and healthcare research,rdkit,Free,Full · Python wheel,ran on Linux,labs/20-bioinformatics-and-healthcare-research/tools/case_rdkit.py
+20,Bioinformatics and healthcare research,scanpy,Free,Full · Python wheel,ran on Linux,labs/20-bioinformatics-and-healthcare-research/tools/case_scanpy.py
+20,Bioinformatics and healthcare research,simpleitk,Free,Full · Python wheel,ran on Linux,labs/20-bioinformatics-and-healthcare-research/tools/case_simpleitk.py
+20,Bioinformatics and healthcare research,mne,Free,Full · Python wheel,ran on Linux,labs/20-bioinformatics-and-healthcare-research/tools/case_mne.py
+20,Bioinformatics and healthcare research,cobra,Free,Full · Python wheel,not run,
+20,Bioinformatics and healthcare research,Bioconductor,Free,Manual / server / web,not run,
+20,Bioinformatics and healthcare research,BLAST+,Free,Manual / server / web,not run,
+20,Bioinformatics and healthcare research,SAMtools,Free,Manual / server / web,not run,
+20,Bioinformatics and healthcare research,PLINK,Free,Manual / server / web,not run,
+20,Bioinformatics and healthcare research,Hail,Free,Manual / server / web,not run,
+20,Bioinformatics and healthcare research,Seurat,Free,Manual / server / web,not run,
+20,Bioinformatics and healthcare research,Open Babel,Free,Manual / server / web,not run,
+20,Bioinformatics and healthcare research,DeepChem,Free,Manual / server / web,not run,
+20,Bioinformatics and healthcare research,AutoDock Vina,Free,Manual / server / web,not run,
+20,Bioinformatics and healthcare research,GROMACS,Free,Manual / server / web,not run,
+20,Bioinformatics and healthcare research,OpenMM,Free,Manual / server / web,not run,
+20,Bioinformatics and healthcare research,MONAI,Free,Manual / server / web,not run,
+20,Bioinformatics and healthcare research,3D Slicer,Free,Manual / server / web,not run,
+20,Bioinformatics and healthcare research,PyRadiomics,Free,Manual / server / web,not run,
+20,Bioinformatics and healthcare research,scikit-survival,Free,Manual / server / web,not run,
+20,Bioinformatics and healthcare research,PyHealth,Free,Manual / server / web,not run,
+20,Bioinformatics and healthcare research,iglu,Free,Manual / server / web,not run,
+20,Bioinformatics and healthcare research,Galaxy,Free tier,Manual / server / web,not run,
+21,Research reproducibility and data management,pytest,Free,Lite · Python wheel,ran on Linux,labs/21-research-reproducibility-and-data-management/tools/case_pytest.py
+21,Research reproducibility and data management,hypothesis,Free,Lite · Python wheel,ran on Linux,labs/21-research-reproducibility-and-data-management/tools/case_hypothesis.py
+21,Research reproducibility and data management,pandera,Free,Lite · Python wheel,ran on Linux,labs/21-research-reproducibility-and-data-management/tools/case_pandera.py
+21,Research reproducibility and data management,optuna,Free,Lite · Python wheel,ran on Linux,labs/21-research-reproducibility-and-data-management/tools/case_optuna.py
+21,Research reproducibility and data management,dvc,Free,Lite · Python wheel,not run,
+21,Research reproducibility and data management,mlflow,Free,Full · Python wheel,not run,
+21,Research reproducibility and data management,prefect,Free,Full · Python wheel,not run,
+21,Research reproducibility and data management,dagster,Free,Full · Python wheel,not run,
+21,Research reproducibility and data management,frictionless,Free,Full · Python wheel,ran on Linux,labs/21-research-reproducibility-and-data-management/tools/case_frictionless.py
+21,Research reproducibility and data management,rocrate,Free,Full · Python wheel,ran on Linux,labs/21-research-reproducibility-and-data-management/tools/case_rocrate.py
+21,Research reproducibility and data management,DataLad,Free,Manual / server / web,not run,
+21,Research reproducibility and data management,Aim,Free,Manual / server / web,not run,
+21,Research reproducibility and data management,Ray Tune,Free,Manual / server / web,not run,
+21,Research reproducibility and data management,Snakemake,Free,Manual / server / web,not run,
+21,Research reproducibility and data management,Nextflow,Free,Manual / server / web,not run,
+21,Research reproducibility and data management,Kedro,Free,Manual / server / web,not run,
+21,Research reproducibility and data management,Airflow,Free,Manual / server / web,not run,
+21,Research reproducibility and data management,Great Expectations,Free,Manual / server / web,not run,
+21,Research reproducibility and data management,Git LFS,Free tier,Manual / server / web,not run,
+21,Research reproducibility and data management,ClearML,Free tier,Manual / server / web,not run,
+21,Research reproducibility and data management,Docker,Free tier,Manual / server / web,not run,
+22,Innovation and product prototyping,freecad,Free,Lite · Scoop,not run,
+22,Innovation and product prototyping,numpy,Free,Lite · Python wheel,ran on Linux,labs/22-innovation-and-product-prototyping/tools/case_numpy.py
+22,Innovation and product prototyping,trimesh,Free,Lite · Python wheel,ran on Linux,labs/22-innovation-and-product-prototyping/tools/case_trimesh.py
+22,Innovation and product prototyping,paho-mqtt,Free,Lite · Python wheel,not run,
+22,Innovation and product prototyping,opencv-python,Free,Full · Python wheel,ran on Linux,labs/22-innovation-and-product-prototyping/tools/case_opencv-python.py
+22,Innovation and product prototyping,mediapipe,Free,Full · Python wheel,not run,
+22,Innovation and product prototyping,Penpot,Free,Manual / server / web,not run,
+22,Innovation and product prototyping,OpenSCAD,Free,Manual / server / web,not run,
+22,Innovation and product prototyping,Blender,Free,Manual / server / web,not run,
+22,Innovation and product prototyping,Sweet Home 3D,Free,Manual / server / web,not run,
+22,Innovation and product prototyping,MeshLab,Free,Manual / server / web,not run,
+22,Innovation and product prototyping,PrusaSlicer,Free,Manual / server / web,not run,
+22,Innovation and product prototyping,Cura,Free,Manual / server / web,not run,
+22,Innovation and product prototyping,QGIS,Free,Manual / server / web,not run,
+22,Innovation and product prototyping,Node-RED,Free,Manual / server / web,not run,
+22,Innovation and product prototyping,Mosquitto,Free,Manual / server / web,not run,
+22,Innovation and product prototyping,OpenPLC,Free,Manual / server / web,not run,
+22,Innovation and product prototyping,ROS 2,Free,Manual / server / web,not run,
+22,Innovation and product prototyping,Gazebo,Free,Manual / server / web,not run,
+22,Innovation and product prototyping,Webots,Free,Manual / server / web,not run,
+22,Innovation and product prototyping,Figma,Free tier,Manual / server / web,not run,
+22,Innovation and product prototyping,ThingsBoard,Free tier,Manual / server / web,not run,
+22,Innovation and product prototyping,Home Assistant,Free tier,Manual / server / web,not run,
+22,Innovation and product prototyping,Grafana,Free tier,Manual / server / web,not run,
+22,Innovation and product prototyping,InfluxDB,Free tier,Manual / server / web,not run,
+23,AI-powered education and research,langgraph,Free,Lite · Python wheel,ran on Linux,labs/23-ai-powered-education-and-research/tools/case_langgraph.py
+23,AI-powered education and research,pydantic-ai,Free,Lite · Python wheel,ran on Linux,labs/23-ai-powered-education-and-research/tools/case_pydantic-ai.py
+23,AI-powered education and research,rdflib,Free,Lite · Python wheel,ran on Linux,labs/23-ai-powered-education-and-research/tools/case_rdflib.py
+23,AI-powered education and research,fastapi,Free,Lite · Python wheel,ran on Linux,labs/23-ai-powered-education-and-research/tools/case_fastapi.py
+23,AI-powered education and research,streamlit,Free,Lite · Python wheel,not run,
+23,AI-powered education and research,llama-index,Free,Full · Python wheel,not run,
+23,AI-powered education and research,google-adk,Free,Full · Python wheel,not run,
+23,AI-powered education and research,semantic-kernel,Free,Full · Python wheel,not run,
+23,AI-powered education and research,dspy,Free,Full · Python wheel,not run,
+23,AI-powered education and research,haystack-ai,Free,Full · Python wheel,ran on Linux,labs/23-ai-powered-education-and-research/tools/case_haystack-ai.py
+23,AI-powered education and research,crewai,Free,Full · Python wheel,not run,
+23,AI-powered education and research,mcp,Free,Full · Python wheel,ran on Linux,labs/23-ai-powered-education-and-research/tools/case_mcp.py
+23,AI-powered education and research,owlready2,Free,Full · Python wheel,ran on Linux,labs/23-ai-powered-education-and-research/tools/case_owlready2.py
+23,AI-powered education and research,AutoGen,Free,Manual / server / web,not run,
+23,AI-powered education and research,llama.cpp,Free,Manual / server / web,not run,
+23,AI-powered education and research,FAISS,Free,Manual / server / web,not run,
+23,AI-powered education and research,Chroma,Free,Manual / server / web,not run,
+23,AI-powered education and research,PostgreSQL / pgvector,Free,Manual / server / web,not run,
+23,AI-powered education and research,Apache Jena,Free,Manual / server / web,not run,
+23,AI-powered education and research,Protégé,Free,Manual / server / web,not run,
+23,AI-powered education and research,gradio,Free tier,Full · Python wheel,not run,
+23,AI-powered education and research,Ollama,Free tier,Manual / server / web,not run,
+23,AI-powered education and research,Qdrant,Free tier,Manual / server / web,not run,
+23,AI-powered education and research,Neo4j,Free tier,Manual / server / web,not run,
